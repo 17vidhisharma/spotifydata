@@ -2,9 +2,6 @@
 
 An exploration of trends, genres, and listening behaviour using Python and exploratory data analysis.
 
-<p align="center"> <img src="spotify_banner_placeholder.png" width="90%"> </p>
-
-(I can generate a real banner for this project if you want.)
 
 🎧 Overview
 
