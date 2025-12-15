@@ -37,8 +37,6 @@ Correlation Map
 
 Several audio features show interesting relationships, such as tempo with energy and valence with danceability.
 
-(If you want, I will add all plots to the README as embedded images.)
-
 🧪 Methods and Techniques
 
 • Data cleaning
